@@ -4,7 +4,7 @@ import 'builder_screen.dart';
 import 'painters.dart';
 import 'dart:math';
 
-//import 'package:inclass04/painters.dart';
+';
 
 class EmojiHome extends StatefulWidget {
   const EmojiHome({super.key});
